@@ -2,7 +2,7 @@
 
 Machine learning project that **predicts the price of a used car** (regression) and **classifies it as Cheap or Expensive** (classification), with an interactive **Streamlit** web app.
 
-<!-- Live demo: add your Streamlit link here after deploying, e.g. https://your-app.streamlit.app -->
+Live demo: https://used-cars-price-predictor-o4dfwsew96u3bn3w3gphwa.streamlit.app/
 
 ## Dataset
 `used_cars.csv` — 4,009 used cars with brand, model year, mileage, fuel type, engine, accident history, title status and price.
